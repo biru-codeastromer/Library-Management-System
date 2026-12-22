@@ -23,7 +23,7 @@ class BookRepository {
   }
 
   public async update(id: string, data: Partial<Book>) {
-    return await BookModel.findByIdAndUpdate(id, data, { new: true });
+    return await BookModel.findByIdAndUpdate(id, data, { returnDocument: "after" });
   }
 
   public async delete(id: string) {
