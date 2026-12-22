@@ -46,7 +46,7 @@ class App {
     }
     connect(dbUri)
       .then(() => console.log("Database connected..."))
-      .catch((error) => console.log("DB Connection Error:", error));
+      .catch(() => console.error("Database connection failed"));
   }
 }
 
